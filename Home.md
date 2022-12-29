@@ -1,4 +1,5 @@
-# Welcome to the Two-Man-Job  Secret-Sharing!
+# THE TWO MAN-JOB
+Implementation of Shamir's Secret Sharing Algorithm 
 
 ***
 

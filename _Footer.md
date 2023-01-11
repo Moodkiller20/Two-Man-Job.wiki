@@ -1,3 +1,3 @@
-Programmer:
+Programmer & Author:
 * Giovanni 
 * Andrew 
